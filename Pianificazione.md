@@ -1,0 +1,23 @@
+# Ore necessarie per la realizzazione del mio progetto:
+
+* minimo 200 ore di lavoro manuale per la scrittura del codice di tutte le pagine del sito;
+* 100 ore di studio dei vari codici di programmazione(PHP, HTML, MySql, CSS...) svolte in contemporanea alla scrittura del 
+ codice;
+* 8 ore dedicate alla stesura della documentazione e alla completo inserimento di commenti all'interno di tutte le pagine di 
+ codice;
+* 50 ore di ricerca e risoluzione di vari errori durante la scrittura del codice.
+
+# Passaggi:
+* Progettazione Database del sito(e continuo aggiornamento durante l'avanzamento del progetto);
+* Creazione Database;
+* Progettazione Struttura sito web(numero di pagine, funzioni delle pagine...);
+* Scrittura delle varie pagine di codice, in ordine:
+1. Intro
+2. Login
+3. Registrazione
+4. Home
+5. Pagine di Gestione
+
+* Inserimento di dati del database per verificare corretto funzionamento delle funzioni; 
+* Revisione Finale; 
+
