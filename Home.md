@@ -1,11 +1,6 @@
-# Sito Scolastico Gestionale Per Professori
+# Benvenuto, qui troverai tutte le caratteristiche del mio progetto!
 
-## Finalità:
-
-Permettere l’accesso tramite registrazione e in seguito login da parte dei professori verso una
-
-piattaforma gestionale delle classi, degli alunni, delle materie dei voti e dei compiti in classe.
-
-## Prodotto realizzato:
-
-Sito Web gestionale per professori.
+* Architettura di alto livello
+* Pianificazione
+* Specifiche esterne
+* Specifiche interne
