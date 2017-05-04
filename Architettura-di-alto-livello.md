@@ -1,4 +1,4 @@
-### Architettura di alto livello
+# Architettura di alto livello
 
 Il sito web è composto da una pagina introduttiva, pagina login e registrazione, una pagina home e 4 pagine collegata ad essa, cioè gestione insegnante, classe, alunni e domande.
 
@@ -18,19 +18,19 @@ Pagina web nella quale è possibile registrarsi se non si possiede un'account, i
 
 È la pagina principale del sito, da qui è possibile accedere a tutte le altre funzioni, si presenta con quattro bottoni: Gestione Classi, Gestione Professore, Gestione Alunni e Gestione Domande, i quali permettono la connessione alle diverse pagine.
 
-# Gestione Classi
+### Gestione Classi
 
 Permette la visualizzazione sotto forma di tabella delle classi appartenenti all'utente loggato, è possibile anche effettuare una ricerca in caso si desiderasse visualizzare una classe specifica.
 
-# Gestione Professore
+### Gestione Professore
 
 Dentro questa pagina è possibile visualizzare le informazioni dell'utente loggato.
 
-# Gestione Alunni
+### Gestione Alunni
 
 In Aggiornamento...
 
-# Gestione Domande...
+### Gestione Domande...
 
 In Aggiornamento
 
