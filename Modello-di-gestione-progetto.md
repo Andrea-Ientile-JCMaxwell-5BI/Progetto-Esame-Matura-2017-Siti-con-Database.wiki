@@ -1,4 +1,4 @@
-* Per questo progetto abbiamo usato un modello di gestione a cascata, le fasi avvengono una dopo l'altra e la fase precedente deve essere completata prima di iniziare la seguente.
+* Per questo progetto abbiamo usato un modello di gestione a cascata, le fasi avvengono una dopo l'altra e la fase precedente deve essere completata prima di iniziare la seguente. ogni fase restituisce un output che verrà utilizzato come input nella fase successiva.
 * Ogni fase e' solitamente composta da piu' sotto-fasi.
 * generalmente ogni fase/sotto-fase genera uno o piu' documenti/file come risultato.
 
