@@ -5,7 +5,7 @@ Per il funzionamento del sito è stato creato un database con le seguenti tabell
 
 ## Pagina Iniziale - Introduttiva
 
-Il sito web a prima vista si presenta con una semplice schermata con due bottoni "login" e "registrazione", appunto per effettuare l'accesso o la registrazione.
+Il sito web a prima vista si presenta con una semplice schermata con due bottoni "login" e "registrazione", appunto per effettuare l'accesso o la registrazione. Ogni utente loggato potrà accedere solo ai propri dati, non è possibile effettuare l'accesso al sito senza avere un account.
 
 ## Pagina Login
 
