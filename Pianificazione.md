@@ -23,5 +23,8 @@
 
 ## Pianificazione
 
- * [PID](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/PID_progetto.docx)
- * [Matrice delle responsabilità](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/matrice_responsabilit%C3%A0_progetto.xlsx)
+ * [PID](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/Documenti_Pianificazione/PID_progetto.docx)
+ * [Matrice delle responsabilità](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/Documenti_Pianificazione/matrice_responsabilit%C3%A0_progetto.xlsx)
+* [Risorse](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/Documenti_Pianificazione/Risorse.png)
+* [GANT](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/Documenti_Pianificazione/GANT.png)
+* [PERT_1](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/Documenti_Pianificazione/PERT_1.png) [PERT_2](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/Documenti_Pianificazione/PERT_2.png)[PERT_3](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/Documenti_Pianificazione/PERT_3.png)
