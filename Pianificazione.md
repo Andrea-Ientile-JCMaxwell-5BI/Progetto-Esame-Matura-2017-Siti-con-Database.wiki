@@ -21,3 +21,6 @@
 * Inserimento di dati del database per verificare corretto funzionamento delle funzioni; 
 * Revisione Finale; 
 
+## Pianificazione
+
+ [GitHub](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/PID_progetto.docx)
