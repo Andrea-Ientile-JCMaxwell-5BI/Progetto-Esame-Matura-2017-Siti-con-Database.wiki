@@ -23,4 +23,4 @@
 
 ## Pianificazione
 
- [GitHub](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/PID_progetto.docx)
+ [PID](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/PID_progetto.docx)
