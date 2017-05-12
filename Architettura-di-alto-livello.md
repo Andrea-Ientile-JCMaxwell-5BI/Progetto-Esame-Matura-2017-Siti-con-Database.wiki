@@ -1,6 +1,7 @@
 # Architettura di alto livello
 
 Il sito web è composto da una pagina introduttiva, pagina login e registrazione, una pagina home e 4 pagine collegata ad essa, cioè gestione insegnante, classe, alunni e domande.
+Per il funzionamento del sito è stato creato un database con le seguenti tabelle: professori, alunni, classi, materie, voti, domande. 
 
 ## Pagina Iniziale - Introduttiva
 
