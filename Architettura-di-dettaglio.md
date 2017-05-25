@@ -23,6 +23,8 @@ Le tabelle sono composte da i seguenti elementi(PK indica le primary key, FK le 
 * Professori(PK id_professore, nome, cognome, data_nascita, username, password)
 * Voti(PK id_voto, FK id_alunno, valutazione, tipologia)
 
+![Diagramma](https://github.com/Andrea-Ientile-JCMaxwell-5BI/Progetto-Esame-Matura-2017-Siti-con-Database/blob/master/Documenti_Pianificazione/diagrammaa.png)
+
 Il sito web sarà composto da varie pagine, la pagina di accesso è composta da due bottoni(registrazione, login) che permettono di scegliere se registrasi o effettuare l'accesso, dopo aver effettuato il login o la registrazione(e in seguito accesso) si verrà indirizzati verso la pagina home dove tramite la disposizione di quattro bottoni sarà possibile accedere alle diverse funzioni del sito nominate: gestione classi, gestione alunni, gestione professore e gestione domande.
 
 
